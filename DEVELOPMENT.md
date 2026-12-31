@@ -51,20 +51,23 @@ dotnet test -v normal
 ```
 
 ### Releases
-- Create release tags using semantic versioning format: `<major>.<minor>.<patch>`
+Nightlies and versioned releases both go through `.github/workflows/release.yml`.
+
+- **Nightly**: runs on a schedule, and is skipped if the `nightly` branch is already at HEAD. The version comes from GitVersion.
+- **Versioned release**: Actions tab -> Release -> Run workflow, pick the branch and enter a version. Once the build and tests pass, the packages are pushed to nuget.org and a draft GitHub release is created with the GUI and CLI zips attached. Add notes to the draft and publish it, which creates the tag. Publish it soon after, as Spriggit downloads `SpriggitCLI.zip` from the release and can't see it while it's a draft.
+
+Version format is `<major>.<minor>.<patch>`:
 - Always include the patch number, even if it's zero (e.g., `3.1.0`, not `3.1`)
 - **Do not prefix with `v`** (e.g., use `3.1.0`, not `v3.1.0`)
-- This format is required for GitVersion compatibility
 
-#### Creating GitHub Release Drafts
-1. Find the last release tag: `git tag --sort=-version:refname`
-2. Get commits since last release: `git log --oneline <last-tag>..HEAD`
-3. Construct release notes by categorizing commits:
-   - **Enhancements**: New features, performance improvements, major changes
-   - **Bug Fixes**: Bug fixes and corrections
-   - **Testing & Documentation**: Test additions, documentation updates
-4. Create draft release: `gh release create <version> --draft --title "<version>" --notes "<release-notes>" --target main`
-5. Include full changelog link: `**Full Changelog**: https://github.com/Mutagen-Modding/Spriggit/compare/<last-tag>...<new-tag>`
+Do not create the tag or GitHub release by hand; publishing a GitHub release does not push packages.
+
+#### Writing Release Notes
+Edit the draft that the workflow created, categorizing the commits since the last release:
+- **Enhancements**: New features, performance improvements, major changes
+- **Bug Fixes**: Bug fixes and corrections
+- **Testing & Documentation**: Test additions, documentation updates
+- Include the full changelog link: `**Full Changelog**: https://github.com/Mutagen-Modding/Spriggit/compare/<last-tag>...<new-tag>`
 
 ## Project Structure
 
