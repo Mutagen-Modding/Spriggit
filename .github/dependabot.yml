@@ -1,0 +1,15 @@
+version: 2
+updates:
+  - package-ecosystem: nuget
+    directory: /
+    schedule:
+      interval: daily
+      time: "09:00"
+    allow:
+      - dependency-name: "Mutagen.Bethesda*"
+      - dependency-name: "Noggog.*"
+    groups:
+      mutagen:
+        patterns:
+          - "Mutagen.Bethesda*"
+          - "Noggog.*"
