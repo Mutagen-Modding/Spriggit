@@ -12,63 +12,63 @@
     </PackageVersion>
     <PackageVersion Include="Microsoft.SourceLink.GitHub" Version="10.0.300" PrivateAssets="All" />
     <PackageVersion Include="Mutagen.Bethesda">
-      <Version>[0.54.0]</Version>
+      <Version>[0.55.0]</Version>
     </PackageVersion>
     <PackageVersion Include="Mutagen.Bethesda.Core">
-      <Version>[0.54.0]</Version>
+      <Version>[0.55.0]</Version>
     </PackageVersion>
     <PackageVersion Include="Mutagen.Bethesda.Kernel">
-      <Version>[0.54.0]</Version>
+      <Version>[0.55.0]</Version>
     </PackageVersion>
     <PackageVersion Include="Mutagen.Bethesda.Skyrim">
-      <Version>[0.54.0]</Version>
+      <Version>[0.55.0]</Version>
     </PackageVersion>
     <PackageVersion Include="Mutagen.Bethesda.Oblivion">
-      <Version>[0.54.0]</Version>
+      <Version>[0.55.0]</Version>
     </PackageVersion>
     <PackageVersion Include="Mutagen.Bethesda.Fallout3">
-      <Version>[0.54.0]</Version>
+      <Version>[0.55.0]</Version>
     </PackageVersion>
     <PackageVersion Include="Mutagen.Bethesda.Fallout4">
-      <Version>[0.54.0]</Version>
+      <Version>[0.55.0]</Version>
     </PackageVersion>
     <PackageVersion Include="Mutagen.Bethesda.Starfield">
-      <Version>[0.54.0]</Version>
+      <Version>[0.55.0]</Version>
     </PackageVersion>
     <PackageVersion Include="Mutagen.Bethesda.Testing">
-      <Version>[0.54.0]</Version>
+      <Version>[0.55.0]</Version>
     </PackageVersion>
     <PackageVersion Include="Mutagen.Bethesda.Serialization">
-      <Version>[1.38.6]</Version>
+      <Version>[1.39.0]</Version>
     </PackageVersion>
     <PackageVersion Include="Mutagen.Bethesda.Serialization.Newtonsoft">
-      <Version>[1.38.6]</Version>
+      <Version>[1.39.0]</Version>
     </PackageVersion>
     <PackageVersion Include="Mutagen.Bethesda.Serialization.SourceGenerator">
-      <Version>[1.38.6]</Version>
+      <Version>[1.39.0]</Version>
     </PackageVersion>
     <PackageVersion Include="Mutagen.Bethesda.Serialization.Yaml">
-      <Version>[1.38.6]</Version>
+      <Version>[1.39.0]</Version>
     </PackageVersion>
     <PackageVersion Include="Newtonsoft.Json" Version="13.0.4" />
     <PackageVersion Include="Noggog.Autofac">
-      <Version>[4.3.0]</Version>
+      <Version>[5.0.2]</Version>
     </PackageVersion>
     <PackageVersion Include="Noggog.CSharpExt">
-      <Version>[4.3.0]</Version>
+      <Version>[5.0.2]</Version>
     </PackageVersion>
     <PackageVersion Include="Noggog.CSharpExt.Windows">
-      <Version>[4.3.0]</Version>
+      <Version>[5.0.2]</Version>
     </PackageVersion>
     <PackageVersion Include="Noggog.GitRepository" Version="1.7.0" />
     <PackageVersion Include="Noggog.Testing">
-      <Version>[4.3.0]</Version>
+      <Version>[5.0.2]</Version>
     </PackageVersion>
     <PackageVersion Include="Noggog.WPF">
-      <Version>[4.3.0]</Version>
+      <Version>[5.0.2]</Version>
     </PackageVersion>
     <PackageVersion Include="Noggog.SourceGenerators">
-      <Version>[4.3.0]</Version>
+      <Version>[5.0.2]</Version>
     </PackageVersion>
     <PackageVersion Include="NuGet.Build.Tasks" Version="6.14.0" />
     <PackageVersion Include="NuGet.PackageManagement" Version="7.6.0" />

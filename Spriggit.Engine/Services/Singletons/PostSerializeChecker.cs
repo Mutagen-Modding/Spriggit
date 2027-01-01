@@ -142,7 +142,7 @@ public class PostSerializeChecker
             }
         }
         
-        using var mod = ModInstantiator.ImportGetter(path, release, new BinaryReadParameters()
+        using var mod = ModFactory.ImportGetter(path, release, new BinaryReadParameters()
         {
             FileSystem = _fileSystem,
             MasterFlagsLookup = masterFlagsLookup

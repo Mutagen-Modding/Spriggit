@@ -29,7 +29,7 @@ public class LocalizeEnforcer
         LoadOrder<IModMasterStyledGetter>? masterFlagsLookup =
             keyedMasterStyles == null ? null : new LoadOrder<IModMasterStyledGetter>(keyedMasterStyles);
 
-        var mod = ModInstantiator.ImportSetter(modPath, release, BinaryReadParameters.Default with
+        var mod = ModFactory.ImportSetter(modPath, release, BinaryReadParameters.Default with
         {
             FileSystem = _fileSystem,
             MasterFlagsLookup = masterFlagsLookup

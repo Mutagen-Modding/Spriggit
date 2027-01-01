@@ -117,7 +117,7 @@ public class FormIDCollisionFixer
             MasterFlagsLookup = masterFlagsLookup,
         };
         
-        var origMergedMod = ModInstantiator<TMod>.Importer(origMergedModPath.Path, meta.Release, readParams);
+        var origMergedMod = ModFactory<TMod>.Importer(origMergedModPath.Path, meta.Release, readParams);
         
         // ToDo
         // Swap to more official mutagen call
@@ -194,7 +194,7 @@ public class FormIDCollisionFixer
             backupDays: 0,
             localize: null);
 
-        var branchMod = ModInstantiator<TMod>.Importer(origMergedModPath.Path, meta.Release, readParams);
+        var branchMod = ModFactory<TMod>.Importer(origMergedModPath.Path, meta.Release, readParams);
 
         _logger.Information("Executing reassignment");
         _reassigner.Reassign<TMod, TModGetter>(
@@ -241,7 +241,7 @@ public class FormIDCollisionFixer
             backupDays: 0,
             localize: null);
 
-        var newMergedMod = ModInstantiator<TMod>.Importer(newMergedModPath.Path, meta.Release, readParams);
+        var newMergedMod = ModFactory<TMod>.Importer(newMergedModPath.Path, meta.Release, readParams);
 
         var newCollisions = _detector.LocateCollisions(newMergedMod);
         if (newCollisions.Count != 0)
